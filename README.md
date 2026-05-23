@@ -14,3 +14,5 @@ Abra o arquivo index.html no navegador.
 5. Aguardar revisao do code owner.
 6. Fazer ajustes se necessario.
 7. Fazer merge somente apos aprovacao.
+
+nomes: Érik Gustavo Rossi Teodoro, Guilherme da Rocha, Tauana aparecida presa, Carlos henrique schram, João Pedro Agustini Teixeira, Adrian Henrique de Borba - T04

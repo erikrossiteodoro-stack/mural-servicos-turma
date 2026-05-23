@@ -6,7 +6,7 @@
     margin: 0;
     font-family: Arial, sans-serif;
     background: #f2f5f3;
-    color: #1f2933;
+    color: #cf851e;
   }
   
   .topo {
@@ -18,7 +18,7 @@
   
   .etiqueta {
     display: inline-block;
-    background: #e31e24;
+    background: #ddcdcd;
     padding: 6px 12px;
     border-radius: 999px;
     font-weight: bold;
@@ -30,10 +30,10 @@
   }
   
   .painel {
-    background: white;
+    background: rgb(188, 18, 18);
     padding: 20px;
     border-radius: 16px;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 6px 18px rgba(217, 22, 110, 0.08);
     margin-bottom: 20px;
   }
   
@@ -58,7 +58,7 @@
   
   .card {
     background: white;
-    border-left: 6px solid #0969da;
+    border-left: 6px solid #dab409;
     border-radius: 16px;
     padding: 18px;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
@@ -66,7 +66,7 @@
   
   .card h3 {
     margin-top: 0;
-    color: #004823;
+    color: #0a0048;
   }
   
   .card span {
